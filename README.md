@@ -1,6 +1,6 @@
 # Minecraft Skin Renderer
 
-![Minecraft Skin Renderer logo](MCSR_logo.png)
+![Minecraft Skin Renderer logo](https://raw.githubusercontent.com/GitTroyer/Minecraft-Skin-Renderer/main/MCSR_logo.png)
 
 A lightweight Python library for rendering Minecraft player skins as:
 
@@ -119,11 +119,11 @@ The library creates images like this:
 
 - **A static 3D-styled render**
 
-    ![Skin 3D Render PNG](src/renders/MC_skin_3d.png)
+    ![Skin 3D Render PNG](https://raw.githubusercontent.com/GitTroyer/Minecraft-Skin-Renderer/main/src/renders/MC_skin_3d.png)
 
 - **A rotating GIF animation around the character model**
 
-    ![Skin 3D Render GIF](src/renders/MC_skin_3d_turnable.gif)
+    ![Skin 3D Render GIF](https://raw.githubusercontent.com/GitTroyer/Minecraft-Skin-Renderer/main/src/renders/MC_skin_3d_turnable.gif)
 
 The default example uses a Minecraft skin texture URL and saves it to the `renders/` directory.
 
